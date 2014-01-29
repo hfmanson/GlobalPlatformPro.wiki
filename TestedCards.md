@@ -9,5 +9,6 @@
 * JCOP31 v2.4.1 JC2.2.2/GP2.1.1 (should be common)
 * Athena ID-protect JC2.2.2/GP2.1.1 (common?)
 
-## Untested links
+## Untested cards with links
  * [J3D081 JCOP v2.4.2 JC3.0.1/GP2.1.1 40€](http://www.motechno.com/javacard3.0.html)
+ * **If you buy one of these, please tell how it works**
