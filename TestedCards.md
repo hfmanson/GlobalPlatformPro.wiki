@@ -5,7 +5,7 @@
   * This is a USB token
 * [JCOP J3D081 v2.4.2 JavaCard 3.0.1/GlobalPlatform 2.2 40€](http://www.motechno.com/javacard3.0.html)
 
-## Tested cards without a *confirmed* shop link (probably links are to same cards)
+## Tested cards without a *confirmed* shop link
 * Oberthur Cosmo v7 128K JavaCard 2.2.2/GlobalPlatform 2.1.1 (smartcardfocus.com used to sell it)
 * [JCOP31 v2.4.1 JavaCard 2.2.2/GlobalPlatform 2.1.1 18€] (like this: http://www.cryptoshop.com/jcop-31-v2-4-1-72k.html)
 * [Athena ID-protect JC2.2.2/GP2.1.1 29€](http://www.cryptoshop.com/idprotect-key-usb-nano-laser.html)
