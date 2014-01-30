@@ -5,9 +5,9 @@
   * This is a USB token
 
 ## Without a shop link
-* Oberthur Cosmo v7 128K JC2.2.2/GP2.1.1
-* JCOP31 v2.4.1 JC2.2.2/GP2.1.1 (should be common)
-* Athena ID-protect JC2.2.2/GP2.1.1 (common?)
+* Oberthur Cosmo v7 128K JC2.2.2/GP2.1.1 (smartcardfocus.com used to sell it)
+* JCOP31 v2.4.1 JC2.2.2/GP2.1.1 (like this: http://www.cryptoshop.com/jcop-31-v2-4-1-72k.html)
+* Athena ID-protect JC2.2.2/GP2.1.1 (like this: http://www.cryptoshop.com/idprotect-key-usb-nano-laser.html)
 
 ## Untested cards with links
  * [J3D081 JCOP v2.4.2 JC3.0.1/GP2.1.1 40€](http://www.motechno.com/javacard3.0.html)
