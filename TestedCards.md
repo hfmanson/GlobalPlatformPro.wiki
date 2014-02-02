@@ -11,7 +11,7 @@
 * [Athena ID-protect JC2.2.2/GP2.1.1 29€](http://www.cryptoshop.com/idprotect-key-usb-nano-laser.html)
  * Or this: http://www.cryptoshop.com/athena-idprotect-java-card-bio-match-on-card.html
  * See this http://www.athena-scs.com/docs/products-solutions-datasheets/athena-idprotect-laser.pdf
-
-
+* [JCOP v2.4.1 NXP J3A080 Dual Interface Card (10 pcs.) 110€](https://www.united-access.com/javacard)
+* [Gemalto TOP IM FIPS CY2 £14.00](http://smartware2u.com/products/30-gemalto-top-im-fips-cy2.aspx)
 ## More information about different cards
  * http://www.fi.muni.cz/~xsvenda/jcsupport.html
