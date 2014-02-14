@@ -14,5 +14,9 @@
 * [JCOP v2.4.1 NXP J3A080 Dual Interface Card (10 pcs.) 110€](https://www.united-access.com/javacard)
 * [Gemalto TOP IM FIPS CY2 £14.00](http://smartware2u.com/products/30-gemalto-top-im-fips-cy2.aspx)
 
+## More cards that shall work
+* [GEMALTO IDCORE 10 - GEMALTO TOP IM GX4 JavaCard 2.2.2/GlobalPlatform 2.1.1 16€] (http://www.cryptoshop.com/gemalto-idcore-10-gemalto-top-im-gx4.html)
+* [GEMALTO IDCORE 3010 CC / TOP DM CC 25€](http://www.cryptoshop.com/gemalto-top-dm-cc.html)
+
 ## More information about different cards
  * http://www.fi.muni.cz/~xsvenda/jcsupport.html
