@@ -13,7 +13,10 @@ TIP: When ordering cards online, always make sure that you ask for cards with de
 * [JCOP J3D081 v2.4.2 JavaCard 3.0.1/GlobalPlatform 2.2 40€](http://www.motechno.com/javacard3.0.html)
 
 ## More cards that should work but wait confirmation
-* [GEMALTO IDCORE 10 - GEMALTO TOP IM GX4 JavaCard 2.2.2/GlobalPlatform 2.1.1 16€] (http://www.cryptoshop.com/gemalto-idcore-10-gemalto-top-im-gx4.html)
+* [GEMALTO IDCORE 10 - GEMALTO TOP IM GX4 JavaCard 2.2.1/GlobalPlatform 2.0.1 16€] (http://www.cryptoshop.com/gemalto-idcore-10-gemalto-top-im-gx4.html)
+  * Works flawlessly. Virgin cars require unlocking with "-visa2 -key <motherkey>"
+  * Unlocking only works in clear mode (-mode clr) for some reason.
+  * Instead of a reasonable error code a failed transaction is returned on errors.
 * [GEMALTO IDCORE 3010 CC / TOP DM CC 25€](http://www.cryptoshop.com/gemalto-top-dm-cc.html)
 
 ## Tested cards without a confirmed shop link
