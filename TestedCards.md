@@ -8,7 +8,7 @@ TIP: When ordering cards online, always make sure that you ask for cards with de
 ## Supported cards (with a confirmed shop link)
 * [SmartCafe Expert 3.2 72K JavaCard 2.2.1/GlobalPlatform 2.1.1 12€](http://www.smartcardfocus.com/shop/ilp/id~521/SmartCafe_Expert_3_2_72K/p/index.shtml)
   * and other products with same name but different EEPROM + connectivity
-* [Yubikey NEO CCID JavaCard 3.0.X/GlobalPlatform 2.1.1 50$](https://store.yubico.com/store/catalog/index.php?cPath=21)
+* [Yubikey NEO CCID JavaCard 3.0.X/GlobalPlatform 2.1.1 50$](https://store.yubico.com/store/catalog/index.php?cPath=21) **NB** Newer tokens [do not come with public GlobalPlatform keys](https://www.yubico.com/2014/07/yubikey-neo-updates/) and thus the token is not usable! You can try asking for a developer version though.
   * This is a USB token
 * [JCOP J3D081 v2.4.2 JavaCard 3.0.1/GlobalPlatform 2.2 40€](http://www.motechno.com/javacard3.0.html)
 
