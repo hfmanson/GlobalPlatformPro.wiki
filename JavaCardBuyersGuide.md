@@ -2,7 +2,7 @@
 
 JavaCard is an *almost-a-commodity* platform for creating small applications that run inside a smart card chip. Such applications usually deal with handling of cryptographic keys or otherwise processing cryptographic secrets.
 
-This is a cheat sheet for buying JavaCard-s from the Internet. It comes as-is, with no endorsements nor warranty!
+This is a cheat sheet for buying blank, **developer-friendly JavaCard-s from the Internet**. It comes as-is, with **no endorsements nor warranty**!
 
 ## What to ask / look out for
  * **JavaCard version**: 2.2.2, with 3.0.1 and 3.0.4 becoming popular. **Bigger is better** but for actual rollout check the necessary features, algorithms and maybe try to aim for 2.2.2-compatible code.
