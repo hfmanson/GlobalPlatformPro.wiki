@@ -36,7 +36,7 @@ In alphabetical order:
 
 ## Checking for compatibility
 
-[TestedCards](https://github.com/martinpaljak/GlobalPlatform/wiki/TestedCards) contains a list of smart cards that have been checked to work with the GlobalPlatform tool. Simple ```gp -l``` should get you going.
+[TestedCards](https://github.com/martinpaljak/GlobalPlatform/wiki/TestedCards) contains a list of smart cards that have been checked to work with the [GlobalPlatform tool](https://github.com/martinpaljak/GlobalPlatform#globalplatform-from-openkms). Simple ```gp -l``` should get you going.
 
 ## Need help ?
 
