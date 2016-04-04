@@ -5,14 +5,12 @@
 > * Has been verified as working for at least a "load-install-lock-uninstall-unlock" cycle
 
 ## G&D
-### SmartCafe Expert 3.2 series (JC 2.2.1, GP 2.1.1)
-* http://www.smartcardfocus.com/shop/ilp/id~684/smartcafe-expert-6-0-80k-dual-/p/index.shtml
+### SmartCafe Expert 3.2 (JC 2.2.1, GP 2.1.1)
 * http://www.smartcardfocus.com/shop/ilp/id~521/smartcafe-expert-3-2-72k/p/index.shtml
 * http://www.smartcardfocus.com/shop/ilp/id~523/smartcafe-expert-3-2-144k-dual/p/index.shtml
 
 notes:
 * By default require EMV diversification (`gp -l -emv`). Remove with `gp -unlock -emv`
-
 
 ### SmartCafe Expert 6.0 (JC 3.0.1, GP 2.2)
 * http://www.smartcardfocus.com/shop/ilp/id~684/smartcafe-expert-6-0-80k-dual-/p/index.shtml
