@@ -10,16 +10,14 @@
 * http://www.smartcardfocus.com/shop/ilp/id~521/smartcafe-expert-3-2-72k/p/index.shtml
 * http://www.smartcardfocus.com/shop/ilp/id~523/smartcafe-expert-3-2-144k-dual/p/index.shtml
 
-----
-
+notes:
 * By default require EMV diversification (`gp -l -emv`). Remove with `gp -unlock -emv`
 
 
 ### SmartCafe Expert 6.0 (JC 3.0.1, GP 2.2)
 * http://www.smartcardfocus.com/shop/ilp/id~684/smartcafe-expert-6-0-80k-dual-/p/index.shtml
 
-----
-
+notes:
 * SCP03, with default keys being diversified by EMV (3DES) but resulting keys being AES-128
 
 ## NXP (JCOP series)
@@ -34,8 +32,7 @@
 ### IDCore 10
 * http://www.cryptoshop.com/gemalto-idcore-10-gemalto-top-im-gx4.html
 
-----
-
+notes:
 * Usual keying options is `-key <motherkey> -visa2`
 
 ### IDCore 3010
