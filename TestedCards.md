@@ -17,6 +17,7 @@ notes:
 
 notes:
 * SCP03, with default keys being diversified by EMV (3DES) but resulting keys being AES-128
+* Thus use `-emv -relax` to view the content of the card
 
 ## NXP (JCOP series)
 * http://www.motechno.com/javacard3.0.html
