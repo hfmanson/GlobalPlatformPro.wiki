@@ -10,3 +10,6 @@ Auto-detected ISD AID: A000000018434DFF33FFFF89000000
 
 SIM/GP key mapping
 http://www.etsi.org/deliver/etsi_ts/102200_102299/102225/09.00.00_60/ts_102225v090000p.pdf
+
+NFC device for NFC UICC:
+http://www.gsma.com/newsroom/wp-content/uploads//TS.26v9.0.pdf
