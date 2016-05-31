@@ -13,3 +13,6 @@ http://www.etsi.org/deliver/etsi_ts/102200_102299/102225/09.00.00_60/ts_102225v0
 
 NFC device for NFC UICC:
 http://www.gsma.com/newsroom/wp-content/uploads//TS.26v9.0.pdf
+
+eSIM provisioning
+http://www.gsma.com/connectedliving/wp-content/uploads/2014/01/1.-GSMA-Embedded-SIM-Remote-Provisioning-Architecture-Version-1.1.pdf
