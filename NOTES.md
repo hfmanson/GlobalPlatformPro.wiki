@@ -16,3 +16,6 @@ http://www.gsma.com/newsroom/wp-content/uploads//TS.26v9.0.pdf
 
 eSIM provisioning
 http://www.gsma.com/connectedliving/wp-content/uploads/2014/01/1.-GSMA-Embedded-SIM-Remote-Provisioning-Architecture-Version-1.1.pdf
+
+eSIM protection profile:
+http://www.gsma.com/connectedliving/sgp-05-embedded-uicc-protection-profile/
