@@ -19,3 +19,7 @@ http://www.gsma.com/connectedliving/wp-content/uploads/2014/01/1.-GSMA-Embedded-
 
 eSIM protection profile:
 http://www.gsma.com/connectedliving/sgp-05-embedded-uicc-protection-profile/
+
+
+captransf.jar
+http://pastebin.com/Rt6Ac5iH
