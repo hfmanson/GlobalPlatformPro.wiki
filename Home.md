@@ -22,14 +22,14 @@ Building JavaCard applets is equally pleasing with [ant-javacard](https://github
 ```shell
 git clone https://github.com/martinpaljak/GlobalPlatformPro
 cd GlobalPlatformPro
-mvn package
-ant
+mvn package # build with maven, producing ./target/gp.jar
+ant # optimize with ProGuard, producing ./gp.jar
 ```
 
 ## NEWS
  * SCP03 support in [latest version](https://github.com/martinpaljak/GlobalPlatformPro/releases)
  * Tentative [milestones](https://github.com/martinpaljak/GlobalPlatformPro/milestones)
- * [JavaCard Buyer's Guide of 2016](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/JavaCardBuyersGuide)
+ * [JavaCard Buyer's Guide of 2017](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/JavaCardBuyersGuide)
 
 ### Usage
 
