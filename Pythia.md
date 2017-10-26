@@ -7,7 +7,7 @@ It looks at some publicly readable information from the card (ATR, CPLC, Key tem
 
 
 ## Why such a weird name?
-Because maybe naming it "Oracle" would be a red herring.
+Because maybe naming it "Oracle" would be a red herring. And because https://en.wikipedia.org/wiki/Pythia
 
 ## Reading materials
 - https://curiosity.com/topics/ancient-greek-temples-were-purposely-built-over-fault-lines-curiosity
