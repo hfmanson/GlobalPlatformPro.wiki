@@ -61,8 +61,15 @@ ISD: 112233445566 (INITIALIZED)
 > Tip: do not change the ISD AID unless you know what and why.
 
 ### Transitioning to `SECURED` state
-Once preparations are done and before the card is put into use, it should be set to `SECURED` state. The transition is `OP_READY` -> `INITIALIZED` -> `SECURED`. This transition path is irreversible. To transition the card to `INITIALIZED` state, use `$ gp -initialize-card`. To transition the card to `SECURED` state, use `$ gp -secure-card`. You can automatically transition to `SECURED` from whatever previous state by using force with `-f`:
+Once preparations are done and before the card is put into use, it should be set to `SECURED` state. The transition is `OP_READY` -> `INITIALIZED` -> `SECURED`. This transition path is irreversible. To transition the card to `INITIALIZED` state, use `$ gp -initialize-card`. To transition the card to `SECURED` state, use `$ gp -secure-card`. You can automatically transition to `SECURED` from whatever previous state by using force with `-f`.
 
-Note: some cards or card applications have restrictions based on current card state. For example, allowing certain initialization or personalization steps only in `INITIALIZED` state or refusing to function normally unless the card is in `SECURED` state.
+> Note: some cards or card applications have restrictions based on current card state. For example, allowing certain initialization or personalization steps only in `INITIALIZED` state or refusing to execute certain functions normally unless the card is in `SECURED` state.
 
 ## `SECURED` stage
+
+This is the normal state of the card, once the card has been issued.
+
+### (Un)locking the card or an application
+Administrator, the card itself or an application (with the `CardLock` privilege) on the card can transition the card to `CARD_LOCKED` state. To do this manually, use `$ gp -lock-card`. If this has happened and the card should be unlocked, use `$ gp -unlock-card` to transition the card back to the `SECURED` state.
+
+Similarly, an application can become `LOCKED` if the administrator or card or the application itself decides so. To do this manually, use `$ gp -lock-applet XXXXXXXXXXXX`. Use `$ gp -unlock-applet XXXXXXXXXXXX` to transition the application back to whatever state it was before coming `LOCKED`
