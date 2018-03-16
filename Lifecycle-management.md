@@ -1,4 +1,4 @@
-GlobalPlatformPro focuses on application management during development stage, but it is also a Swiss army knife for card lifecycle management.
+GlobalPlatformPro focuses on application management during development stage, but it is also a Swiss Army knife for card lifecycle management.
 
 ## `OP_READY` and `INITIALIZED` stages
 Most of the preparations should be done in OP_READY state. The exact difference between `OP_READY` and `INITIALIZED` is not precisely defined and depends on specific cards and vendors. Features of the card, management keys and supplementary security domains should be fixed in this stage.
