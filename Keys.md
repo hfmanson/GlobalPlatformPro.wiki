@@ -5,11 +5,17 @@ The `gp` command line tool (and all command samples) use the `40..4F` test key b
 If you do not have the keys, do not ask for help, but ask your card vendor for the keys instead. Only the card vendor can help you.
 
 ## Plaintext keys
-You need three keys to make use of the card manager with SCP01, SCP02 or SCP03: ENC, MAC and DEK. If you have the actual keys and they are all different, you can specify them with `-key-enc`, `-key-mac` and `-key-dek` on the command line. Alternatively, if there is just a single key (like is assumed by the default test key with the value `40..4F`) you can use `-key` to specify it. If using a single key, -kcv can be used to specify the Key Check Value, which is often provided by vendors.
+You need three keys to make use of the card manager with SCP01, SCP02 or SCP03: ENC, MAC and DEK. If you have the actual keys and they are all different, you can specify them with `-key-enc`, `-key-mac` and `-key-dek` on the command line. Alternatively, if there is just a single key (like is assumed by the default test key with the value `40..4F`) you can use `-key` to specify it. If using a single key, `-kcv` can be used to specify the Key Check Value, which is often provided by vendors.
 
+## Diversification
+Key diversification is a process of deriving keys from a master key using some card specific unique data. This way each card has different keys. 
 
+While `INITIALIZE UPDATE` command includes key diversification data in the response, unique input can be chosen by card issuer - it could be the full name of the cardholder, for example. Similarly, the cryptographic algorithms and methods of shuffling and combining the card-specific data with some key type constants, is not strictly standardised. There are well known methods and also proprietary methods (security through obscurity). Thus, even if you know the master key but not the diversification method, it might not be very useful.
 
-Default `40..4F` works for most cards with SCP01 and SCP02 and some cards with SCP03 with AES-128 keys. You MUST know the keys for your card. Ask your card vendor for the keys. GlobalPlatformPro is quite useless without the necessary keys.
+GlobalPlatformPro supports three diversification methods for plaintext keys:
+ * EMV (`-emv`)
+ * VISA2 (`-visa2`)
+ * SCP03 KDF (`-kdf3`)
 
-
-Command line samples assume default test keys of `40..4F`. If you need a custom key, specify it with `-key` (you can give separate keyset components with . You need to know the details or ask your card provider. Some cards require key diversification with `-emv` or `-visa2` (ask your vendor if unsure). A Key Check Value can be given with `-kcv` option.
+## Custom key provider
+For keeping master keys in a HSM, fetching per-card keys from a database or for implementing custom key diversification methods, subclass `SessionKeyProvider`. TODO: using custom providers from command line
