@@ -11,11 +11,11 @@ To extradite an application to a different security domain during installation, 
 The SSD must accept the extradition, so create
 ## Extraditing applications
 
-    gp -extradite <AID> -to <AID>
+    gp -move <AID> -to <AID>
 
 Both security domains must allow the extradition or the operation will fail.
 
 ### Creating a new tree
 A new tree is one which has itself as root. Create it with
 
-    gp -extradite <AID> -to <AID>
+    gp -move <AID> -to <AID>
